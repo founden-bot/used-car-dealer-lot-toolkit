@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DealerMagic Listing Helper</title>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body { margin: 0; width: 360px; font-family: system-ui, -apple-system, sans-serif; background: #FFFFFF; color: #09090B; }
+    .head { display: flex; align-items: center; justify-content: space-between; padding: 12px 14px; border-bottom: 1px solid #E4E4E7; }
+    .brand { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 14px; }
+    .brand img { width: 22px; height: 22px; border-radius: 5px; }
+    .tag { font-size: 11px; color: #52525B; background: #F4F4F5; padding: 2px 7px; border-radius: 999px; }
+    .body { padding: 12px 14px; display: flex; flex-direction: column; gap: 10px; }
+    .row { display: flex; gap: 6px; }
+    input { flex: 1; height: 34px; border: 1px solid #D4D4D8; border-radius: 8px; padding: 0 10px; font-family: ui-monospace, monospace; font-size: 12px; color: #09090B; background: #FFFFFF; }
+    button { height: 34px; border: 1px solid #D4D4D8; border-radius: 8px; background: #FFFFFF; color: #09090B; font-size: 12px; font-weight: 600; padding: 0 11px; cursor: pointer; }
+    button.primary { background: #1D4ED8; border-color: #1D4ED8; color: #FFFFFF; }
+    button:disabled { opacity: 0.55; cursor: default; }
+    .card { border: 1px solid #E4E4E7; border-radius: 10px; padding: 10px; background: #FAFAFA; font-size: 12px; line-height: 1.4; }
+    .title { font-weight: 700; font-size: 13px; margin: 0 0 4px; color: #09090B; }
+    .muted { color: #52525B; font-size: 11px; }
+    .actions { display: flex; flex-direction: column; gap: 6px; }
+    a.btn { display: flex; align-items: center; justify-content: center; height: 36px; border-radius: 8px; text-decoration: none; font-size: 12px; font-weight: 600; border: 1px solid #D4D4D8; color: #09090B; background: #FFFFFF; }
+    a.btn.primary { background: #1D4ED8; border-color: #1D4ED8; color: #FFFFFF; }
+    .sample { display: flex; gap: 10px; align-items: center; border: 1px solid #E4E4E7; border-radius: 10px; padding: 8px; background: #FFFFFF; }
+    .sample img { width: 46px; height: 82px; object-fit: cover; border-radius: 6px; flex-shrink: 0; border: 1px solid #E4E4E7; }
+    .sample a { color: #1D4ED8; font-weight: 600; text-decoration: none; font-size: 11px; }
+  </style>
+</head>
+<body>
+  <div class="head">
+    <div class="brand"><img src="icons/icon-48.png" alt="DealerMagic" /><span>DealerMagic</span></div>
+    <span class="tag">Free NHTSA + Reels</span>
+  </div>
+  <div class="body">
+    <div class="muted" id="scanStatus">Click Scan Page or paste a 17-digit VIN from your listing.</div>
+    <div class="row">
+      <input id="vinInput" maxlength="17" placeholder="17-digit US VIN" aria-label="17-digit US VIN" />
+      <button id="decodeBtn" class="primary" type="button">Decode</button>
+    </div>
+    <div class="row">
+      <input id="priceInput" placeholder="Price ($)" aria-label="Asking price" />
+      <input id="milesInput" placeholder="Mileage" aria-label="Mileage" />
+      <button id="scanBtn" type="button">Scan Page</button>
+    </div>
+
+    <div id="resultCard" class="card" style="display:none;">
+      <div class="title" id="vehTitle"></div>
+      <div class="muted" id="vehMeta"></div>
+      <div class="muted" id="recallLine" style="margin-top:4px;color:#09090B;font-weight:600;"></div>
+    </div>
+
+    <div class="sample">
+      <img src="sample-poster.jpg" alt="Finished 2021 Honda CR-V 9:16 sales reel sample" />
+      <div>
+        <div class="title" style="font-size:12px;">Judge a finished 9:16 vehicle reel</div>
+        <div class="muted" style="margin-bottom:4px;">2021 Honda CR-V EX AWD built from 4 real lot photos ($9/car, no contract).</div>
+        <a id="watchReelLink" href="https://dealermagic.co/demo/crv/2021-honda-crv-9x16-sales-reel.mp4" target="_blank" rel="noreferrer">Watch finished 1080p MP4 reel &rarr;</a>
+      </div>
+    </div>
+
+    <div class="actions">
+      <a id="studioLink" class="btn primary" href="https://dealermagic.co/" target="_blank" rel="noreferrer">Open in Vehicle Studio ($9/car)</a>
+      <a id="checkCsvLink" class="btn" href="https://dealermagic.co/check-inventory?utm_source=browser_extension&utm_medium=popup" target="_blank" rel="noreferrer">Check Full DMS CSV Inventory (No Sign-Up)</a>
+      <a id="docsLink" class="btn" href="https://dealermagic.co/used-car-window-sticker-generator" target="_blank" rel="noreferrer">Print FTC Buyers Guide / Bill of Sale</a>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
