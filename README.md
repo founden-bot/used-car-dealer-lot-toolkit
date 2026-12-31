@@ -76,3 +76,18 @@ Before spending money on a vehicle reel or AI showroom staging for a newly acqui
 ![On-Lot Photo Readiness Comparison: Retake First vs Ready for $9 Reel](docs/lot-photo-check-pin-2x3.jpg)
 
 Inspect a full verifiable before-and-after listing pack (4 untouched phone photos vs. finished 9:16 sales reel and AI Showroom hero) at [dealermagic.co/before-and-after](https://dealermagic.co/before-and-after?utm_source=github&utm_medium=readme&utm_campaign=lot_photo_check) or preview your own lot photos free at [dealermagic.co](https://dealermagic.co/?utm_source=github&utm_medium=readme&utm_campaign=lot_photo_check).
+
+## Dedicated $9 Studios for Turo Hosts, Auto Detailers & Private Sellers
+
+Beyond independent used-car dealerships, DealerMagic ships dedicated instant-preview studios (preview 3 clean AI Showroom hero shots and a 9:16 captioned walkaround reel free before paying `$9` single-car, `$39` 5-car, or `$69` 10-car, zero subscription):
+
+- **Turo Hosts & Rental Fleets:** [dealermagic.co/turo-car-photos](https://dealermagic.co/turo-car-photos?utm_source=github&utm_medium=readme&utm_campaign=turo_detailer_private_2027) ([Turo Photo Specs](https://dealermagic.co/marketplace-specs/turo?utm_source=github&utm_medium=readme&utm_campaign=turo_detailer_private_2027))
+- **Auto Detailing, Ceramic Coating & Recon Shops:** [dealermagic.co/auto-detailing-before-after-reel-studio](https://dealermagic.co/auto-detailing-before-after-reel-studio?utm_source=github&utm_medium=readme&utm_campaign=turo_detailer_private_2027)
+- **Private Sellers & Auction Flippers (Bring a Trailer, Cars & Bids, FB Marketplace, eBay Motors, Craigslist):** [dealermagic.co/sell-your-car-photos-and-reel](https://dealermagic.co/sell-your-car-photos-and-reel?utm_source=github&utm_medium=readme&utm_campaign=turo_detailer_private_2027) ([Bring a Trailer Specs](https://dealermagic.co/marketplace-specs/bring-a-trailer?utm_source=github&utm_medium=readme&utm_campaign=turo_detailer_private_2027) | [Cars & Bids Specs](https://dealermagic.co/marketplace-specs/cars-and-bids?utm_source=github&utm_medium=readme&utm_campaign=turo_detailer_private_2027))
+- **All 11 Marketplace Photo & Video Specs:** [dealermagic.co/marketplace-specs](https://dealermagic.co/marketplace-specs?utm_source=github&utm_medium=readme&utm_campaign=turo_detailer_private_2027)
+
+## Public Automotive APIs & AI Discovery Manifests
+
+- **OpenAPI 3.1 Spec (Free NHTSA VIN Decode & Lot Photo Readiness Check):** [dealermagic.co/openapi.json](https://dealermagic.co/openapi.json)
+- **APIs.json Index:** [dealermagic.co/apis.json](https://dealermagic.co/apis.json)
+- **MCP & AI Agent Discovery:** [dealermagic.co/.well-known/mcp.json](https://dealermagic.co/.well-known/mcp.json) | [dealermagic.co/.well-known/agent-card.json](https://dealermagic.co/.well-known/agent-card.json) | [dealermagic.co/llms.txt](https://dealermagic.co/llms.txt)
