@@ -18,6 +18,14 @@ Judge finished `$9` listing packs directly against authentic outdoor lot photos 
   [https://dealermagic.co/?utm_source=github&utm_medium=readme&utm_campaign=crv_before_after](https://dealermagic.co/?utm_source=github&utm_medium=readme&utm_campaign=crv_before_after)
 - **Pay-per-car pricing:** `$9` (1 car), `$39` (5 cars, `$7.80/car`), `$69` (10 cars, `$6.90/car`). Unlimited `$0` price-drop refreshes while the car is on your lot.
 
+## January Auction-Arrival Workflow & Printable Lot QR Windshield Sheet
+
+Fresh wholesale cars arriving from **Manheim, ACV Auctions, OPENLANE (ADESA), or BacklotCars** burn $38 to $55/day in floorplan and depreciation every day they sit un-listed.
+
+- **Web Launchpad (Zero Sign-Up):** Decode any 17-digit VIN + open NHTSA recalls, calculate 5-day floorplan burn, print an 8.5x11 **scannable QR windshield spec sheet** (Text Desk / VDP URL / Call), and send arrival photos straight into a `$9` single-vehicle listing pack:
+  [https://dealermagic.co/auction-arrival-listing?utm_source=github&utm_medium=readme&utm_campaign=auction_arrival_jan2027](https://dealermagic.co/auction-arrival-listing?utm_source=github&utm_medium=readme&utm_campaign=auction_arrival_jan2027)
+- **CLI Utility:** `node auction-arrival-checklist.mjs --vin 1FTEW1EP5NFA12345 --hammer 26800 --fee 625 --hauler 475 --recon 950 --ask 32900`
+
 ## Included Free Inventory-Prep Tools
 
 1. **Formula-Driven Excel & Google Sheets Inventory Listing Prep Workbook (`templates/DealerMagic-Independent-Dealer-Inventory-Listing-Prep-Workbook.xlsx`)**
