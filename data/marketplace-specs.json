@@ -1,0 +1,98 @@
+{
+  "source": "https://dealermagic.co/marketplace-specs",
+  "license": "MIT",
+  "updated": "2026-12-31",
+  "channels": [
+    {
+      "slug": "facebook-marketplace",
+      "name": "Facebook Marketplace",
+      "aspectRatio": "4:3 or 1:1",
+      "recommendedResolution": "1600x1200",
+      "video": "9:16 1080x1920 H.264 MP4",
+      "aiBackgroundAllowed": true,
+      "url": "https://dealermagic.co/marketplace-specs/facebook-marketplace"
+    },
+    {
+      "slug": "autotrader",
+      "name": "AutoTrader",
+      "aspectRatio": "4:3 or 16:9",
+      "recommendedResolution": "1600x1200 or 1920x1080",
+      "aiBackgroundAllowed": true,
+      "url": "https://dealermagic.co/marketplace-specs/autotrader"
+    },
+    {
+      "slug": "cargurus",
+      "name": "CarGurus",
+      "aspectRatio": "4:3 landscape",
+      "recommendedResolution": "1600x1200",
+      "aiBackgroundAllowed": true,
+      "url": "https://dealermagic.co/marketplace-specs/cargurus"
+    },
+    {
+      "slug": "cars-com",
+      "name": "Cars.com",
+      "aspectRatio": "4:3 or 16:9",
+      "recommendedResolution": "1600x1200 or 1920x1080",
+      "aiBackgroundAllowed": true,
+      "url": "https://dealermagic.co/marketplace-specs/cars-com"
+    },
+    {
+      "slug": "instagram-reels",
+      "name": "Instagram Reels",
+      "aspectRatio": "9:16 vertical",
+      "recommendedResolution": "1080x1920 30fps H.264 MP4",
+      "safeZone": "Top 14%, Bottom 22%, Right 15% clear",
+      "url": "https://dealermagic.co/marketplace-specs/instagram-reels"
+    },
+    {
+      "slug": "tiktok",
+      "name": "TikTok",
+      "aspectRatio": "9:16 vertical",
+      "recommendedResolution": "1080x1920 30fps H.264 MP4",
+      "safeZone": "Bottom 24%, Right 16% clear",
+      "url": "https://dealermagic.co/marketplace-specs/tiktok"
+    },
+    {
+      "slug": "ebay-motors",
+      "name": "eBay Motors",
+      "aspectRatio": "4:3 or 16:9",
+      "recommendedResolution": "1600x1200 (500px min, up to 24 photos)",
+      "overlaysAllowed": false,
+      "url": "https://dealermagic.co/marketplace-specs/ebay-motors"
+    },
+    {
+      "slug": "craigslist",
+      "name": "Craigslist",
+      "aspectRatio": "4:3 landscape",
+      "recommendedResolution": "1600x1200 (up to 24 photos)",
+      "url": "https://dealermagic.co/marketplace-specs/craigslist"
+    },
+    {
+      "slug": "turo",
+      "name": "Turo",
+      "aspectRatio": "16:9 or 3:2 landscape",
+      "recommendedResolution": "1920x1080 or 2048x1366 (step 5 paces back for ~20% auto-crop)",
+      "aiBackgroundAllowed": false,
+      "note": "Keep untouched originals isolated in 02-marketplace-clean/ for Turo; use 9:16 reel & AI Showroom only for off-platform social marketing.",
+      "url": "https://dealermagic.co/marketplace-specs/turo"
+    },
+    {
+      "slug": "bring-a-trailer",
+      "name": "Bring a Trailer (BaT)",
+      "aspectRatio": "3:2 or 4:3 landscape",
+      "recommendedResolution": "1600x1200+ unedited originals",
+      "aiBackgroundAllowed": false,
+      "overlaysAllowed": false,
+      "url": "https://dealermagic.co/marketplace-specs/bring-a-trailer"
+    },
+    {
+      "slug": "cars-and-bids",
+      "name": "Cars & Bids",
+      "aspectRatio": "3:2 or 4:3 landscape",
+      "recommendedResolution": "1600x1200+ unedited originals",
+      "aiBackgroundAllowed": false,
+      "overlaysAllowed": false,
+      "url": "https://dealermagic.co/marketplace-specs/cars-and-bids"
+    }
+  ]
+}
