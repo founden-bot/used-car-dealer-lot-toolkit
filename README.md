@@ -26,6 +26,14 @@ Fresh wholesale cars arriving from **Manheim, ACV Auctions, OPENLANE (ADESA), or
   [https://dealermagic.co/auction-arrival-listing?utm_source=github&utm_medium=readme&utm_campaign=auction_arrival_jan2027](https://dealermagic.co/auction-arrival-listing?utm_source=github&utm_medium=readme&utm_campaign=auction_arrival_jan2027)
 - **CLI Utility:** `node auction-arrival-checklist.mjs --vin 1FTEW1EP5NFA12345 --hammer 26800 --fee 625 --hauler 475 --recon 950 --ask 32900`
 
+## Spanish 16 CFR 455.5 FTC Buyers Guide (Guia del Comprador) & Bilingual Lot QR
+
+US dealerships negotiating used-car sales in Spanish must display a Spanish-language FTC Buyers Guide under **16 CFR 455.5**.
+
+- **Free Printable 8.5x11 Spanish Buyers Guide + Scannable Lot QR Hub (Zero Sign-Up):**
+  [https://dealermagic.co/es?utm_source=github&utm_medium=readme&utm_campaign=spanish_buyers_guide_jan2027](https://dealermagic.co/es?utm_source=github&utm_medium=readme&utm_campaign=spanish_buyers_guide_jan2027)
+- **CLI Utility:** `node buyers-guide-es-qr.mjs --vin 1FTEW1EP5NFA12345 --stock DM-4105 --price 33900 --warranty as-is --dealer "Your Lot Name" --sms "+15125550199"`
+
 ## Included Free Inventory-Prep Tools
 
 1. **Formula-Driven Excel & Google Sheets Inventory Listing Prep Workbook (`templates/DealerMagic-Independent-Dealer-Inventory-Listing-Prep-Workbook.xlsx`)**
