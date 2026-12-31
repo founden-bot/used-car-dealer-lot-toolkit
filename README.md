@@ -2,11 +2,15 @@
 
 Free open-source tools, Excel/Google Sheets inventory prep workbook, DMS CSV readiness checker, and browser extension for independent US used-car dealers preparing vehicles for Facebook Marketplace, Google Vehicle Listings, CarGurus, AutoTrader, and Instagram Reels.
 
-## Verifiable Before-and-After Vehicle Listing Proof (Stock #DM-4082)
+## Verifiable 3-Vehicle Before-and-After Listing Proof (Truck, SUV & Daily Driver)
 
-Judge a finished 2021 Honda CR-V EX AWD listing pack (`41,280 mi`, `$24,900`, VIN `2HKRW2H50MH614082`) directly against the 4 untouched outdoor phone photos before spending a dollar:
+Judge finished `$9` listing packs directly against authentic outdoor lot photos across three core independent lot segments before spending a dollar:
 
-![2021 Honda CR-V Before and After Used-Car Listing Proof](docs/before-and-after-listing-comparison.jpg)
+- **Pickup Truck (Stock #DM-4105):** 2022 Ford F-150 STX FX4 4x4 SuperCrew (`$33,900`, `38,450 mi`)
+- **Compact SUV (Stock #DM-4082):** 2021 Honda CR-V EX AWD (`$24,900`, `41,280 mi`)
+- **Daily-Driver Sedan (Stock #DM-4119):** 2023 Honda Accord EX (`$23,400`, `28,640 mi`)
+
+![3-Vehicle Used-Car Before and After Listing Proof: F-150, CR-V, Accord](docs/3-vehicles-before-and-after-cover.jpg)
 
 - **Inspect all 4 raw lot photos, interactive AI Showroom slider, playable 1080p 9:16 sales reel & $0 price-drop refresh:**
   [https://dealermagic.co/before-and-after?utm_source=github&utm_medium=readme&utm_campaign=crv_before_after](https://dealermagic.co/before-and-after?utm_source=github&utm_medium=readme&utm_campaign=crv_before_after)
