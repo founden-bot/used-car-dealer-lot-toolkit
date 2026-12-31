@@ -43,3 +43,16 @@ node decode-vin.mjs 2HKRW2H50MH614082
 ## License
 
 MIT License. Maintained by [DealerMagic](https://dealermagic.co).
+
+## On-Lot 90-Second Photo Readiness Checklist (Before Paying for a Reel)
+
+Before spending money on a vehicle reel or AI showroom staging for a newly acquired car, check your actual phone photos against these four on-lot rules:
+
+1. **Front 3/4 Hero (10% margin):** Stand 2 steps farther back than feels natural so both bumper corners, the roof, and all visible wheels have breathing room for 9:16 vertical reel and 16:9 VDP crops.
+2. **Rear 3/4 Exterior:** Keep the sun behind your back so the tailgate and badges stay evenly lit (and make sure the image is at least 1000px on the short edge; Google Vehicle Listings rejects photos under 500px).
+3. **Driver Cabin & Dashboard:** Open the driver door wide and shoot from the B-pillar so the steering wheel, infotainment screen, and seat bolster are sharp.
+4. **Odometer / Condition Detail:** Include any real wear or minor scuff honestly so buyers trust the listing.
+
+![On-Lot Photo Readiness Comparison: Retake First vs Ready for $9 Reel](docs/lot-photo-check-pin-2x3.jpg)
+
+Inspect a full verifiable before-and-after listing pack (4 untouched phone photos vs. finished 9:16 sales reel and AI Showroom hero) at [dealermagic.co/before-and-after](https://dealermagic.co/before-and-after?utm_source=github&utm_medium=readme&utm_campaign=lot_photo_check) or preview your own lot photos free at [dealermagic.co](https://dealermagic.co/?utm_source=github&utm_medium=readme&utm_campaign=lot_photo_check).
