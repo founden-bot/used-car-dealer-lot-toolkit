@@ -57,8 +57,9 @@ US dealerships negotiating used-car sales in Spanish must display a Spanish-lang
    - Auto-generates ready-to-paste **Facebook Marketplace & VDP descriptions** from your inventory rows via standard formulas.
    - Includes Frazer (`M-8`), DealerCenter, AutoManager, and Wayne Reaves CSV export checklists + Google Vehicle Listings untouched-photo rules.
 2. **DMS CSV Listing Readiness Checker (`check-dms-csv-readiness.mjs`)**
-   - Audits authorized CSV exports from Frazer, DealerCenter, AutoManager, Wayne Reaves, DealerClick, and vAuto for missing prices, invalid VINs, and photo blockers.
-   - Browser version (zero install): [https://dealermagic.co/check-inventory?utm_source=github&utm_medium=readme&utm_campaign=crv_before_after](https://dealermagic.co/check-inventory?utm_source=github&utm_medium=readme&utm_campaign=crv_before_after)
+   - Check the stock numbers, vehicle details, prices, VIN format and cover links in your CSV locally. Sold and held cars stay off the list. Include a Photo URLs column with public HTTPS links separated by `|`, or use `image_link` and `additional_image_link`.
+   - Use `--photo-list` to share stock numbers, vehicle names, photo tasks and a four-shot phone checklist. The file leaves out VINs, asking prices, dealer notes and photo URLs. Review your stock and vehicle fields before sharing.
+   - The offline check can spot a repeated link. To open images, check dimensions, find identical files at different links and preview a sales reel, [check your CSV in DealerMagic](https://dealermagic.co/check-inventory?from=toolkit&utm_source=github&utm_medium=readme&utm_campaign=inventory_photos). Only use photos you have permission to share.
 3. **17-Digit NHTSA VIN & Safety Recall Decoder (`decode-vin.mjs`)**
    - Live US DOT NHTSA vPIC factory specs + open recall check.
 4. **Floorplan & Holding Cost Calculator (`floorplan-profit-calc.mjs`)**
@@ -70,7 +71,10 @@ US dealerships negotiating used-car sales in Spanish must display a Spanish-lang
 
 ```bash
 # Audit your Frazer or DealerCenter CSV export locally
-node check-dms-csv-readiness.mjs templates/sample-frazer-inventory.csv
+node check-dms-csv-readiness.mjs templates/frazer-dealercenter-inventory-template.csv
+
+# Save a separate photo list for the lot team. Always choose a new output file.
+node check-dms-csv-readiness.mjs templates/frazer-dealercenter-inventory-template.csv --photo-list > lot-photos.csv
 
 # Decode any 17-digit US VIN via official NHTSA vPIC API
 node decode-vin.mjs 2HKRW2H50MH614082
