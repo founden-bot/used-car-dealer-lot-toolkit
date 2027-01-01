@@ -1,0 +1,114 @@
+.dmvs-wrap {
+	max-width: 700px;
+	color: #151515;
+}
+.dmvs-controls p {
+	line-height: 1.55;
+	font-size: 14px;
+	overflow-wrap: anywhere;
+}
+.dmvs-car {
+	background: #fff;
+	border: 1px solid #d6d6d6;
+	border-radius: 16px;
+	padding: clamp(14px, 3vw, 28px);
+	margin-block: 20px;
+}
+.dmvs-sheet {
+	text-align: center;
+	background: #fff;
+	color: #111;
+	overflow-wrap: anywhere;
+}
+.dmvs-sheet p, .dmvs-sheet h2 {
+	margin: 0;
+	padding: 0;
+	line-height: 1.2;
+	color: inherit;
+}
+.dmvs-logo {
+	display: block;
+	max-width: 46%;
+	max-height: 52px;
+	width: auto;
+	height: auto;
+	margin: 0 auto 10px;
+}
+.dmvs-sheet .dmvs-dealer {
+	font-size: 18px;
+	margin-bottom: 12px;
+}
+.dmvs-sheet h2 {
+	font-size: clamp(24px, 3vw, 38px);
+	font-weight: 750;
+	letter-spacing: -0.025em;
+}
+.dmvs-sheet .dmvs-stock {
+	font: bold 18px/1.3 monospace;
+	margin-top: 8px;
+}
+.dmvs-code svg {
+	display: block;
+	width: min(94%, 320px);
+	height: auto;
+	margin: 12px auto;
+}
+.dmvs-sheet .dmvs-scan {
+	font-weight: bold;
+	font-size: 22px;
+}
+.dmvs-sheet .dmvs-host {
+	font-size: 16px;
+	margin-top: 6px;
+}
+.dmvs-car .dmvs-controls {
+	margin-top: 24px;
+	padding-top: 20px;
+	border-top: 1px solid #dedede;
+}
+.dmvs-title-input, .dmvs-input {
+	display: block;
+	width: 100%;
+	max-width: 32em;
+	margin-bottom: 12px;
+}
+.dmvs-car .button {
+	white-space: normal;
+	margin-bottom: 8px;
+}
+@media print {
+	@page { margin: 0.5in; }
+	body.wp-admin, #wpwrap, #wpcontent, #wpbody, #wpbody-content, .dmvs-wrap, .dmvs-car {
+		float: none !important;
+		position: static !important;
+		display: block !important;
+		width: auto !important;
+		min-width: 0 !important;
+		height: auto !important;
+		min-height: 0 !important;
+		max-width: none !important;
+		padding: 0 !important;
+		margin: 0 !important;
+		background: white !important;
+		border: none !important;
+	}
+	html.wp-toolbar { padding-top: 0 !important; }
+	body > :not(#wpwrap), #wpwrap > :not(#wpcontent), #wpcontent > :not(#wpbody),
+	#wpbody > :not(#wpbody-content), #wpbody-content > :not(.dmvs-wrap),
+	.dmvs-controls, .dmvs-car:not(.dmvs-ready) {
+		display: none !important;
+	}
+	.dmvs-ready { break-inside: avoid; }
+	.dmvs-ready ~ .dmvs-ready { break-before: page; }
+	.dmvs-sheet {
+		padding: 0.28in 0.15in;
+		border: 3pt solid #111;
+		border-radius: 18pt;
+	}
+	.dmvs-sheet .dmvs-dealer { font-size: 17pt; }
+	.dmvs-sheet h2 { font-size: 27pt; }
+	.dmvs-sheet .dmvs-stock { font-size: 17pt; }
+	.dmvs-code svg { width: 4.25in; }
+	.dmvs-sheet .dmvs-scan { font-size: 22pt; }
+	.dmvs-sheet .dmvs-host { font-size: 15pt; }
+}

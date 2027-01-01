@@ -2,6 +2,22 @@
 
 Free open-source tools, Excel/Google Sheets inventory prep workbook, DMS CSV readiness checker, and browser extension for independent US used-car dealers preparing vehicles for Facebook Marketplace, Google Vehicle Listings, CarGurus, AutoTrader, and Instagram Reels.
 
+## Windshield QR signs for WordPress
+
+Print one windshield sign per vehicle from your WordPress inventory list. A shopper who scans the code lands on that car on your website. There is no redirect service to keep running.
+
+[Download the installable plugin ZIP](https://github.com/founden-bot/used-car-dealer-lot-toolkit/releases/download/v1.5.0/dealermagic-vehicle-qr-signs.zip) · [Sample CR-V sign (PDF)](https://github.com/founden-bot/used-car-dealer-lot-toolkit/releases/download/v1.5.0/wordpress-cr-v-qr-sign.pdf) · [Plugin source](wordpress/dealermagic-vehicle-qr-signs) · [Installation and compatibility](wordpress/dealermagic-vehicle-qr-signs/readme.txt)
+
+1. In WordPress, go to **Plugins > Add Plugin > Upload Plugin**. Upload `dealermagic-vehicle-qr-signs.zip`, install it and activate it.
+2. Open **Tools > Vehicle QR signs**. Choose your inventory list. Use **Vehicle QR sign** under a car, or select up to 25 and choose **Print vehicle QR signs** under **Bulk actions**.
+3. Check stock numbers and titles, print in portrait with browser headers and footers off, then scan each sign on a signed-out phone before putting it on the car.
+
+Tested in WordPress 7.2 with Motors 1.4.132, Inventory Presser 15.5.0 and LotPress Inventory 1.7.2. The plugin reads their standard stock numbers and skips cars marked sold. For regular posts, pages and other public vehicle types, check availability and enter any stock labels yourself. Requires WordPress 6.3+ and PHP 7.4+.
+
+Printing is free. An editor can separately request a reel preview from DealerMagic. [Watch the CR-V example](https://dealermagic.co/used-car-sales-reel-maker/honda-cr-v-walkaround?utm_source=github&utm_medium=readme&utm_campaign=vehicle_qr). The optional media pack costs $9 for one car.
+
+The WordPress plugin is GPL-2.0-or-later. Its bundled qrcode-generator library is MIT licensed.
+
 ## Verifiable 3-Vehicle Before-and-After Listing Proof (Truck, SUV & Daily Driver)
 
 Judge finished `$9` listing packs directly against authentic outdoor lot photos across three core independent lot segments before spending a dollar:
