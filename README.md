@@ -123,7 +123,7 @@ DealerMagic publishes a keyless Streamable HTTP Model Context Protocol (MCP) ser
 - **Tools:**
   - `decode_us_vin` - Live US DOT NHTSA vPIC specs and open safety recalls for any 17-character VIN
   - `get_state_buyers_guide_rules` - 50-state plus DC Buyers Guide and statutory warranty rules (including Maine and Wisconsin state window forms and federal 16 CFR 455.5 Spanish rules)
-  - `get_marketplace_photo_video_specs` - Exact photo dimensions, aspect ratios, limits, and overlay rules for 11 US vehicle marketplaces (Facebook Marketplace, AutoTrader, Cars.com, CarGurus, Google Vehicle Listings, CarFax, Craigslist, eBay Motors, Turo, Bring a Trailer, Cars & Bids)
+  - `get_marketplace_photo_video_specs` - Exact photo dimensions, aspect ratios, limits, and overlay rules for 11 US vehicle marketplaces (Facebook Marketplace, AutoTrader, CarGurus, Cars.com, Instagram Reels, TikTok, eBay Motors, Craigslist, Turo, Bring a Trailer, Cars & Bids)
   - `get_dms_csv_export_guide` - Step-by-step inventory CSV export mappings for independent US DMS platforms (Frazer, DealerCenter, AutoManager, Wayne Reaves, vAuto, Carsforsale, DealerSocket iDMS, DealerTrack, HomeNet IOL)
   - `calculate_used_car_holding_cost` - Landed cost, front-end gross, daily floorplan carry, break-even day on lot, and faster-turn dollar savings
   - `audit_vehicle_listing_readiness` - Pre-publish listing readiness check covering VIN, photo count, cabin shots, video, price-drop merchandising, and state disclosure obligations
@@ -140,3 +140,11 @@ DealerMagic publishes a keyless Streamable HTTP Model Context Protocol (MCP) ser
   }
 }
 ```
+### Discovery & Live Interactive Dealer Studios (January 2027)
+
+- **Official MCP Registry:** `co.dealermagic/automotive-listing-tools` (`https://dealermagic.co/api/mcp`)
+- **Glama MCP Directory:** https://glama.ai/mcp/connectors/co.dealermagic/dealer-magic-automotive-listing-tools
+- **Machine-Readable Discovery:** [llms.txt](https://dealermagic.co/llms.txt) | [llms-full.txt](https://dealermagic.co/llms-full.txt) | [OpenAPI 3.1](https://dealermagic.co/openapi.json) | [Agent Card](https://dealermagic.co/.well-known/agent-card.json)
+- **Tax-Season 2027 Used-Car & BHPH Inventory Prep Studio:** https://dealermagic.co/tax-season-used-car-listings
+- **Commercial Work Van Studios & OEM Cargo Clearances:** [All Work Vans](https://dealermagic.co/work-van-listing) | [Ford Transit](https://dealermagic.co/work-van-listing/ford-transit) | [Ram ProMaster](https://dealermagic.co/work-van-listing/ram-promaster) | [Chevy Express & GMC Savana](https://dealermagic.co/work-van-listing/chevy-express-gmc-savana) | [Mercedes-Benz Sprinter](https://dealermagic.co/work-van-listing/mercedes-sprinter)
+- **Shareable Buyer Showcase Links & Printable Windshield QR:** [After-Hours QR Studio](https://dealermagic.co/after-hours) | [Live Car Buyer Showcase Demo](https://dealermagic.co/car/sample) | [Live Work Van Buyer Showcase Demo](https://dealermagic.co/car/sample-van)
