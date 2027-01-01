@@ -26,6 +26,8 @@ Select only pages for vehicles currently for sale. A published page can still be
 
 Generating a code and printing use local JavaScript only. Nothing is sent to DealerMagic automatically. Clicking the optional reel button opens DealerMagic in a new tab. Your public listing URL is prefilled from a URL fragment. If you request a preview, DealerMagic receives that URL and reads the listing and its photos to create an unlisted vehicle reel. Use only material you have permission to share. Text edited for printing and the WordPress admin URL are not shared. The preview is free. Downloading a vehicle media pack is a separate purchase.
 
+DealerMagic is operated by O-mega Enterprise, Inc.
+
 Service: https://dealermagic.co/wordpress-vehicle-qr-signs
 Terms: https://dealermagic.co/legal/terms
 Privacy: https://dealermagic.co/legal/privacy
