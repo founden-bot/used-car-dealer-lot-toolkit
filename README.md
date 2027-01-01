@@ -112,3 +112,31 @@ Beyond independent used-car dealerships, DealerMagic ships dedicated instant-pre
 - **OpenAPI 3.1 Spec (Free NHTSA VIN Decode & Lot Photo Readiness Check):** [dealermagic.co/openapi.json](https://dealermagic.co/openapi.json)
 - **APIs.json Index:** [dealermagic.co/apis.json](https://dealermagic.co/apis.json)
 - **MCP & AI Agent Discovery:** [dealermagic.co/.well-known/mcp.json](https://dealermagic.co/.well-known/mcp.json) | [dealermagic.co/.well-known/agent-card.json](https://dealermagic.co/.well-known/agent-card.json) | [dealermagic.co/llms.txt](https://dealermagic.co/llms.txt)
+
+
+## Remote MCP Server (Official MCP Registry)
+
+DealerMagic publishes a keyless Streamable HTTP Model Context Protocol (MCP) server registered in the Official MCP Registry as `co.dealermagic/automotive-listing-tools` (`v2.0.0`):
+
+- **Endpoint:** `https://dealermagic.co/api/mcp`
+- **Transport:** Streamable HTTP (`auth: none`, no API key required)
+- **Tools:**
+  - `decode_us_vin` - Live US DOT NHTSA vPIC specs and open safety recalls for any 17-character VIN
+  - `get_state_buyers_guide_rules` - 50-state plus DC Buyers Guide and statutory warranty rules (including Maine and Wisconsin state window forms and federal 16 CFR 455.5 Spanish rules)
+  - `get_marketplace_photo_video_specs` - Exact photo dimensions, aspect ratios, limits, and overlay rules for 11 US vehicle marketplaces (Facebook Marketplace, AutoTrader, Cars.com, CarGurus, Google Vehicle Listings, CarFax, Craigslist, eBay Motors, Turo, Bring a Trailer, Cars & Bids)
+  - `get_dms_csv_export_guide` - Step-by-step inventory CSV export mappings for independent US DMS platforms (Frazer, DealerCenter, AutoManager, Wayne Reaves, vAuto, Carsforsale, DealerSocket iDMS, DealerTrack, HomeNet IOL)
+  - `calculate_used_car_holding_cost` - Landed cost, front-end gross, daily floorplan carry, break-even day on lot, and faster-turn dollar savings
+  - `audit_vehicle_listing_readiness` - Pre-publish listing readiness check covering VIN, photo count, cabin shots, video, price-drop merchandising, and state disclosure obligations
+
+### Quick Config (Claude Desktop, Cursor, Codex, MCP Clients)
+
+```json
+{
+  "mcpServers": {
+    "dealermagic": {
+      "type": "streamable-http",
+      "url": "https://dealermagic.co/api/mcp"
+    }
+  }
+}
+```
