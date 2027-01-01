@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "co.dealermagic/automotive-listing-tools",
+  "title": "DealerMagic Automotive Listing Tools",
+  "description": "US VIN & NHTSA recalls, 50-state Buyers Guide rules, car marketplace specs, DMS CSV & lot math.",
+  "version": "2.0.0",
+  "websiteUrl": "https://dealermagic.co",
+  "icons": [
+    {
+      "src": "https://dealermagic.co/brand/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dealermagic.co/api/mcp"
+    }
+  ]
+}
