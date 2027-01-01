@@ -155,3 +155,11 @@ DealerMagic publishes a keyless Streamable HTTP Model Context Protocol (MCP) ser
 - **Tax-Season 2027 Used-Car & BHPH Inventory Prep Studio:** https://dealermagic.co/tax-season-used-car-listings
 - **Commercial Work Van Studios & OEM Cargo Clearances:** [All Work Vans](https://dealermagic.co/work-van-listing) | [Ford Transit](https://dealermagic.co/work-van-listing/ford-transit) | [Ram ProMaster](https://dealermagic.co/work-van-listing/ram-promaster) | [Chevy Express & GMC Savana](https://dealermagic.co/work-van-listing/chevy-express-gmc-savana) | [Mercedes-Benz Sprinter](https://dealermagic.co/work-van-listing/mercedes-sprinter)
 - **Shareable Buyer Showcase Links & Printable Windshield QR:** [After-Hours QR Studio](https://dealermagic.co/after-hours) | [Live Car Buyer Showcase Demo](https://dealermagic.co/car/sample) | [Live Work Van Buyer Showcase Demo](https://dealermagic.co/car/sample-van)
+
+## Motorcycle, Powersports & RV Dealer Studios (2027)
+
+- **Motorcycle & Powersports Walkaround Reels & CycleTrader Packs ($9/bike, no subscription):** https://dealermagic.co/motorcycle-dealer-video-listings?utm_source=github&utm_medium=referral&utm_campaign=moto_rv_specs_2027
+- **RV, Camper & Travel Trailer Walkthrough Reels & RVTrader Packs ($9/unit, no subscription):** https://dealermagic.co/rv-dealer-video-listings?utm_source=github&utm_medium=referral&utm_campaign=moto_rv_specs_2027
+- **Commercial Work-Van Clearance Video Studio:** https://dealermagic.co/work-van-listing?utm_source=github&utm_medium=referral&utm_campaign=moto_rv_specs_2027
+- **Full CycleTrader, RVTrader & Powersports/RV DMS CSV Reference:** [docs/MOTORCYCLE-RV-DEALER-SPECS.md](docs/MOTORCYCLE-RV-DEALER-SPECS.md)
+- **Keyless Public MCP Server & AI Catalog:** `https://dealermagic.co/api/mcp` · `https://dealermagic.co/.well-known/ai-catalog.json`
