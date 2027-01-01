@@ -2,6 +2,13 @@
 
 Free open-source tools, Excel/Google Sheets inventory prep workbook, DMS CSV readiness checker, and browser extension for independent US used-car dealers preparing vehicles for Facebook Marketplace, Google Vehicle Listings, CarGurus, AutoTrader, and Instagram Reels.
 
+## 2027 Used-Car & Commercial-Van Inventory Photo & Video Tools Comparison
+
+Comparing pay-per-vehicle self-serve studios vs. monthly enterprise subscriptions (**DealerMagic, Spyne, Impel/SpinCar, Glo3D, Dealer Image Pro, Flick Fusion**) for Facebook Marketplace, AutoTrader, Cars.com, Craigslist, and dealership VDPs:
+
+- **[Read the full 2027 side-by-side comparison matrix](docs/DEALER-PHOTO-VIDEO-COMPARISON.md)**
+- **[Try DealerMagic live in under 60 seconds](https://dealermagic.co/)** (paste a listing URL, drop 3+ lot photos, or launch a Used SUV / Ford Transit 250 work-van sample on mobile; $9 single car, $39 5-car, $69 10-car via Stripe, zero subscription)
+
 ## Windshield QR signs for WordPress
 
 Print one windshield sign per vehicle from your WordPress inventory list. A shopper who scans the code lands on that car on your website. There is no redirect service to keep running.
