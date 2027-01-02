@@ -178,3 +178,10 @@ DealerMagic publishes a keyless Streamable HTTP Model Context Protocol (MCP) ser
 ![Jayco Jay Feather Travel Trailer RV Before and After Proof](docs/rv-before-after-comparison.jpg)
 
 ![Ford Transit 250 Commercial Work Van Rear-Door Clearance Proof](docs/work-van-clearance-proof.jpg)
+
+## 2027 Car Photo Studio Comparisons & License Plate Privacy Benchmark
+
+- Full benchmark doc: [`docs/2027-car-photo-plate-privacy-benchmark.md`](docs/2027-car-photo-plate-privacy-benchmark.md)
+- [Free Browser Car License Plate Blur & Dealer Plate Cover Tool](https://dealermagic.co/car-license-plate-blur-tool) (zero upload, zero watermark, Front/Rear 3/4 presets)
+- Direct 2027 vendor comparisons: [Remove.bg Car Alternative](https://dealermagic.co/vs/remove-bg) | [Photoroom](https://dealermagic.co/vs/photoroom) | [Car Studio AI](https://dealermagic.co/vs/carstudio-ai) | [HelloRamp.ai](https://dealermagic.co/vs/helloramp) | [Canva Pro](https://dealermagic.co/vs/canva) | [All 11 Comparisons](https://dealermagic.co/vs)
+- [50-State FTC Buyers Guide & Free 17-Digit NHTSA VIN Lookup Hub](https://dealermagic.co/buyers-guide)
