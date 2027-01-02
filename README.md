@@ -1,5 +1,7 @@
 # Independent Used-Car Dealer Lot Toolkit (Free Open-Source Utilities)
 
+> **Live on Product Hunt (Jan 2, 2027):** [DealerMagic on Product Hunt](https://www.producthunt.com/posts/dealermagic) · [Try your own phone photos free (no login)](https://dealermagic.co/?mode=photos&utm_source=github&utm_medium=referral&utm_campaign=ph_launch_jan2) · [5-Vehicle Real-Lot Before & After Proof](https://dealermagic.co/before-and-after?utm_source=github&utm_medium=referral&utm_campaign=ph_launch_jan2) ($9/unit, $39/5-pack, $69/10-pack, zero monthly subscription).
+
 Free open-source tools, Excel/Google Sheets inventory prep workbook, DMS CSV readiness checker, and browser extension for independent US used-car dealers preparing vehicles for Facebook Marketplace, Google Vehicle Listings, CarGurus, AutoTrader, and Instagram Reels.
 
 ## 2027 Used-Car & Commercial-Van Inventory Photo & Video Tools Comparison
