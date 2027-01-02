@@ -39,3 +39,13 @@ Export authorized inventory CSV from **IDS Astra**, **Motility Software**, **Lig
 - Official MCP Registry ID: `co.dealermagic/automotive-listing-tools`
 - AI Catalog: `https://dealermagic.co/.well-known/ai-catalog.json`
 - Full machine-readable reference: `https://dealermagic.co/llms-full.txt`
+
+## Verifiable Before-and-After Specialty Inventory Proof
+
+### 1. Motorcycle Showroom Floor to Clean CycleTrader & 9:16 Walkaround Reel
+![2021 Yamaha MT-07 Before and After Proof](motorcycle-before-after-comparison.jpg)
+*Source photo: PackMecEng (CC BY-SA 4.0, Wikimedia Commons). Example bike and pricing only. Preview your own bike free: [DealerMagic Motorcycle Studio](https://dealermagic.co/motorcycle-dealer-video-listings?utm_source=github&utm_medium=referral&utm_campaign=moto_rv_proof_2027).*
+
+### 2. Outdoor RV Photo to Clean RVTrader & 9:16 Walkthrough Reel
+![Jayco Jay Feather Travel Trailer Before and After Proof](rv-before-after-comparison.jpg)
+*Source photo: Anshamblen15 (CC BY-SA 4.0, Wikimedia Commons). Example unit and pricing only. Preview your own RV free: [DealerMagic RV Studio](https://dealermagic.co/rv-dealer-video-listings?utm_source=github&utm_medium=referral&utm_campaign=moto_rv_proof_2027).*
