@@ -1,7 +1,7 @@
 {
   "source": "https://dealermagic.co/marketplace-specs",
   "license": "MIT",
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "channels": [
     {
       "slug": "facebook-marketplace",
@@ -93,6 +93,26 @@
       "aiBackgroundAllowed": false,
       "overlaysAllowed": false,
       "url": "https://dealermagic.co/marketplace-specs/cars-and-bids"
+    },
+    {
+      "slug": "cycletrader",
+      "name": "CycleTrader",
+      "aspectRatio": "4:3 or 16:9 landscape",
+      "recommendedResolution": "1600x1200 or 1920x1080",
+      "video": "9:16 1080x1920 H.264 MP4 walkaround reel",
+      "overlaysAllowed": false,
+      "studioUrl": "https://dealermagic.co/motorcycle-dealer-video-listings",
+      "url": "https://dealermagic.co/marketplace-specs/cycletrader"
+    },
+    {
+      "slug": "rvtrader",
+      "name": "RVTrader & RVUSA",
+      "aspectRatio": "4:3 or 16:9 landscape",
+      "recommendedResolution": "1600x1200 or 1920x1080",
+      "video": "9:16 1080x1920 H.264 MP4 walkthrough reel + locked-door QR sign",
+      "overlaysAllowed": false,
+      "studioUrl": "https://dealermagic.co/rv-dealer-video-listings",
+      "url": "https://dealermagic.co/marketplace-specs/rvtrader"
     }
   ]
 }
