@@ -163,3 +163,16 @@ DealerMagic publishes a keyless Streamable HTTP Model Context Protocol (MCP) ser
 - **Commercial Work-Van Clearance Video Studio:** https://dealermagic.co/work-van-listing?utm_source=github&utm_medium=referral&utm_campaign=moto_rv_specs_2027
 - **Full CycleTrader, RVTrader & Powersports/RV DMS CSV Reference:** [docs/MOTORCYCLE-RV-DEALER-SPECS.md](docs/MOTORCYCLE-RV-DEALER-SPECS.md)
 - **Keyless Public MCP Server & AI Catalog:** `https://dealermagic.co/api/mcp` · `https://dealermagic.co/.well-known/ai-catalog.json`
+
+## Verifiable Before-and-After Proof Across All 4 Dealer Verticals
+
+- **Used Cars (Truck, SUV & Sedan):** [Interactive Before-and-After Proof & Sample ZIP](https://dealermagic.co/before-and-after?utm_source=github&utm_medium=referral&utm_campaign=jan_dealer_proof_2027)
+- **Commercial Work Vans (Ford Transit, Ram ProMaster, Chevy Express, Sprinter):** [Work Van Rear-Door Clearance Studio](https://dealermagic.co/work-van-listing?utm_source=github&utm_medium=referral&utm_campaign=jan_dealer_proof_2027) | [Live Mobile Van Showcase](https://dealermagic.co/car/sample-van)
+- **Motorcycles & Powersports (CycleTrader & 9:16 Reels):** [Motorcycle Dealer Video Studio](https://dealermagic.co/motorcycle-dealer-video-listings?utm_source=github&utm_medium=referral&utm_campaign=jan_dealer_proof_2027) | [Live Mobile Bike Showcase](https://dealermagic.co/car/sample-bike)
+- **RVs, Campers & Travel Trailers (RVTrader & Locked-Door QR):** [RV Dealer Video Studio](https://dealermagic.co/rv-dealer-video-listings?utm_source=github&utm_medium=referral&utm_campaign=jan_dealer_proof_2027) | [Live Mobile RV Showcase](https://dealermagic.co/car/sample-rv)
+
+![2021 Yamaha MT-07 Motorcycle Before and After Proof](docs/motorcycle-before-after-comparison.jpg)
+
+![Jayco Jay Feather Travel Trailer RV Before and After Proof](docs/rv-before-after-comparison.jpg)
+
+![Ford Transit 250 Commercial Work Van Rear-Door Clearance Proof](docs/work-van-clearance-proof.jpg)
